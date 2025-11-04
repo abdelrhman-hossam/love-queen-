@@ -1,0 +1,133 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(#200016, #10001f);
+  height: 100vh;
+  font-family: system-ui;
+  color: #fff;
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+  color: #fff;
+}
+
+header {
+  position: fixed;
+  width: 100%;
+  z-index: 100;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px 50px;
+}
+
+header .logo {
+  font-size: 30px;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+header ul {
+  display: flex;
+  list-style: none;
+}
+
+header ul li {
+  margin-left: 30px;
+}
+
+header ul li a {
+  padding: 6px 15px;
+  transition: 0.3s ease;
+  border-radius: 5px;
+}
+
+header ul li a:hover,
+header ul li a.active {
+  background: #fff;
+  color: #200016;
+}
+
+.main {
+  position: relative;
+  height: 100vh;
+  width: 100%;
+  overflow: hidden;
+}
+
+.main img {
+  position: absolute;
+  width: 100%;
+  pointer-events: none;
+}
+
+#stars {
+  top: 0;
+}
+
+#moon {
+  position: absolute;
+  top: 10%; /* رفعناه لفوق */
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 300px; /* كبرنا حجم القمر */
+  mix-blend-mode: screen;
+  animation: float 4s ease-in-out infinite; /* حركة بسيطة ناعمة */
+}
+
+/* كلمة AA داخل القمر */
+.AA {
+  position: absolute;
+  top: 10%; /* نفس موضع القمر */
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 55px; /* كبرنا حجم الخط */
+  font-weight: bold;
+  text-transform: uppercase;
+  color: #ffffff;
+  text-shadow: 0 0 20px rgba(255, 255, 255, 0.8); /* لمسة إضاءة خفيفة */
+  pointer-events: none;
+}
+
+#mountains3,
+#mountains4,
+#river,
+#boat,
+#mountains7 {
+  width: 100%;
+}
+
+.main::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  height: 150px;
+  width: 100%;
+  background: linear-gradient(to top, #200016, transparent);
+}
+
+.content {
+  padding: 50px;
+  background: #10001f;
+  line-height: 1.8;
+}
+
+.content h2 {
+  font-size: 40px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.content p {
+  font-size: 20px;
+  max-width: 800px;
+  margin: auto;
+  text-align: center;
+  color: #ddd;
+}
